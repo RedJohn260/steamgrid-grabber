@@ -3,6 +3,7 @@
 Native Linux GUI application for browsing and downloading game assets from [SteamGridDB](https://www.steamgriddb.com/). Built with GTK4 and Python.
 
 ![Version](https://img.shields.io/badge/version-3.0-blue) ![License](https://img.shields.io/badge/license-MIT-green) ![Platform](https://img.shields.io/badge/platform-Linux-orange)
+![](images/screenshot.png)
 
 ## Features
 
